@@ -18,6 +18,8 @@ import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.padding
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
+import androidx.glance.layout.Spacer
+import androidx.glance.layout.width
 
 class SimpleWidgetContent : GlanceAppWidget() {
 
@@ -44,8 +46,13 @@ class SimpleWidgetContent : GlanceAppWidget() {
             )
             Row(horizontalAlignment = Alignment.CenterHorizontally) {
                 Button(
-                    text = "Página Principal",
+                    text = "Principal",
                     onClick = actionStartActivity<MainActivity>()
+                )
+                Spacer(modifier = GlanceModifier.width(8.dp))
+                Button(
+                    text = "Trabajo",
+                    onClick = actionStartActivity<WorkActivity>()
                 )
             }
         }
