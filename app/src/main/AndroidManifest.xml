@@ -11,6 +11,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Lab14Widgets">
+        <activity android:name=".WorkActivity" android:exported="false" />
         <receiver android:name=".SimpleWidget"
             android:exported="true">
             <intent-filter>
