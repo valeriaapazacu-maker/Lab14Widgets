@@ -10,7 +10,6 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-
 open class PantallaHotel(private val titulo: String) : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -23,7 +22,6 @@ open class PantallaHotel(private val titulo: String) : ComponentActivity() {
         }
     }
 }
-
 class ReservasActivity : PantallaHotel("Mis reservas")
 class PagosActivity : PantallaHotel("Mis pagos")
 class PuntosActivity : PantallaHotel("Programa de fidelización")
